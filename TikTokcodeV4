@@ -1,5 +1,5 @@
 
-DayPhone[] days = new DayPhone[100];
+DayPhone[] days = new DayPhone[10];
 
 String[] monthNames = {
   "September", "October", "November", "December"
